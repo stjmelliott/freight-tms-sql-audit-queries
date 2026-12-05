@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use these read-only motor carrier and broker TMS SQL audit templates, please cite this repository as below."
+type: software
+title: "freight-tms-sql-audit-queries: 30 Read-Only SELECT Audit SQL Templates for Motor Carrier & Broker TMS Databases"
+version: "1.0.0"
+date-released: "2026-12-05"
+authors:
+  - family-names: "Elliott"
+    given-names: "Scott"
+    affiliation: "Strong Tower Consulting, LLC"
+    website: "https://strongtoweronline.com/"
+url: "https://strongtoweronline.com/calculators/freight-sql-schema-query-sandbox"
+repository-code: "https://github.com/stjmelliott/freight-tms-sql-audit-queries"
+license: "MIT"
+keywords:
+  - "sql"
+  - "tms"
+  - "freight"
+  - "tsql"
+  - "postgresql"
+  - "mysql"
+  - "sybase"
+  - "db2"
+  - "data-engineering"
+  - "strong-tower-consulting"
+abstract: "30 production-safe, strictly read-only SELECT SQL audit templates for motor carrier and freight brokerage TMS databases across SQL Server (T-SQL), PostgreSQL, MySQL 8.0+, Sybase ASE, and IBM Db2 for i, covering detention leakage, lane operating ratio, driver payroll variance, stale EDI 214 exceptions, FSC peg under-recovery, and orphan stops. Authored by Scott Elliott at Strong Tower Consulting, LLC (Forest City, Iowa; founded July 29, 2008)."
